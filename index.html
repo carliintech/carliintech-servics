@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CarliiNTech | Formatação, Limpeza e Montagem de PC</title>
-<meta name="description" content="Formatação por R$ 80, limpeza preventiva completa por R$ 120 e montagem de PC por R$ 150. Chame a CarliiNTech no WhatsApp: (19) 98207-2618.">
+<meta name="description" content="Especial de Natal com 20% OFF: Formatação de R$ 80 por R$ 64, limpeza preventiva completa de R$ 120 por R$ 96 e montagem de PC de R$ 150 por R$ 120. Chame a CarliiNTech no WhatsApp: (19) 98207-2618.">
 <meta property="og:title" content="CarliiNTech | Formatação, Limpeza e Montagem de PC">
 <meta property="og:description" content="Veja os serviços e preços e chame no WhatsApp.">
 <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://carliintech.github.io/carliintech-servics/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"CarliiNTech","url":"https://carliintech.github.io/carliintech-servics/","image":"https://carliintech.github.io/carliintech-servics/og.jpg","telephone":"+55 19 98207-2618","description":"Formatação, limpeza preventiva e montagem de computadores desktop.","sameAs":["https://www.instagram.com/carliin_tech/"],"makesOffer":[{"@type":"Offer","priceCurrency":"BRL","price":"80","itemOffered":{"@type":"Service","name":"Formatação e Otimização"}},{"@type":"Offer","priceCurrency":"BRL","price":"120","itemOffered":{"@type":"Service","name":"Limpeza Preventiva Completa"}},{"@type":"Offer","priceCurrency":"BRL","price":"150","itemOffered":{"@type":"Service","name":"Montagem de PC Completo"}}]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"CarliiNTech","url":"https://carliintech.github.io/carliintech-servics/","image":"https://carliintech.github.io/carliintech-servics/og.jpg","telephone":"+55 19 98207-2618","description":"Formatação, limpeza preventiva e montagem de computadores desktop.","sameAs":["https://www.instagram.com/carliin_tech/"],"makesOffer":[{"@type":"Offer","priceCurrency":"BRL","price":"64","itemOffered":{"@type":"Service","name":"Formatação e Otimização"}},{"@type":"Offer","priceCurrency":"BRL","price":"96","itemOffered":{"@type":"Service","name":"Limpeza Preventiva Completa"}},{"@type":"Offer","priceCurrency":"BRL","price":"120","itemOffered":{"@type":"Service","name":"Montagem de PC Completo"}}]}
 </script>
 <meta property="og:url" content="https://carliintech.github.io/carliintech-servics/">
 <meta name="theme-color" content="#060b14">
@@ -210,6 +210,30 @@ footer a{text-underline-offset:4px}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* ---------- NATAL (remova este bloco, a faixa .lights, o .xmas e o script de neve para voltar ao padrão) ---------- */
+.lights{height:22px;position:relative;background:var(--bg);overflow:hidden;border-bottom:1px solid var(--line)}
+.lights::before{content:"";position:absolute;left:-4px;right:-4px;top:2px;height:8px;border-top:2px solid #5a6b7d;border-radius:50%/100%}
+.lights i{position:absolute;top:6px;width:9px;height:12px;border-radius:50% 50% 55% 55%;background:var(--c);box-shadow:0 0 10px 2px var(--c);animation:twk 2.4s infinite ease-in-out}
+@keyframes twk{50%{opacity:.35;box-shadow:0 0 3px 0 var(--c)}}
+.xmas{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.95rem;margin-bottom:16px;padding:6px 14px;border-radius:999px;background:#c8102e;color:#fff}
+.xmas svg{width:18px;height:18px}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.top-pick{box-shadow:0 30px 60px -34px #c8102e!important}
+.card.top-pick{background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(135deg,#e11d48,#fbbf24 50%,#16a34a) border-box!important}
+.tag{background:#c8102e!important;color:#fff!important}
+.card li::before{border-color:#16a34a}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;z-index:-1;background:radial-gradient(60px 26px at 40px 100%,#eaf4ff 98%,transparent) 0 0/80px 100% repeat-x;opacity:.9}
+:root[data-theme=light] .hero::after{opacity:.0}
+footer .wrap span::before{content:"🎄 "}
+.promo-pill{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#c8102e,#991b1b);color:#fff;border:1px solid #fbbf24;font-weight:700;font-size:.82rem;padding:4px 12px;border-radius:999px;margin-bottom:10px;box-shadow:0 4px 14px rgba(200,16,46,.35)}
+.price-promo{display:flex;flex-direction:column;gap:2px}
+.price-old{font:500 1rem var(--text);color:var(--muted);text-decoration:line-through;opacity:.85}
+.price-now{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
+.price-now .discount-tag{font:700 .78rem var(--text);background:#16a34a;color:#fff;padding:3px 8px;border-radius:6px;letter-spacing:.02em;vertical-align:middle}
+.result .price-old{font-size:.92rem;margin-right:6px}
+.xmas{background:linear-gradient(135deg,#c8102e,#991b1b);border:1px solid #fbbf24;box-shadow:0 8px 22px -6px rgba(200,16,46,.6)}
+.card{border-color:color-mix(in srgb,var(--line) 75%,#fbbf24 25%)}
 </style>
 </head>
 <body>
@@ -230,13 +254,15 @@ footer a{text-underline-offset:4px}
     </nav>
   </div>
 </header>
+<div class="lights" aria-hidden="true" id="lights"></div>
 
 <main>
 <section class="hero" id="inicio" data-mode="calor">
   <div class="wrap">
     <div>
+      <p class="xmas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l3 6h-2l3 5h-3l3 5H5l3-5H5l3-5H6z"/><path d="M12 19v3"/></svg>Feliz Natal! 20% OFF em todos os serviços até o fim do mês</p>
       <h1>Seu PC limpo, rápido e bem montado</h1>
-      <p class="lead">Montagem de computadores e manutenção preventiva com foco em performance e qualidade.</p>
+      <p class="lead">Comece o ano novo com o PC limpo, rápido e sem travar. Montagem e manutenção preventiva com foco em performance e qualidade.</p>
       <p class="only"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Atendimento exclusivo para desktops (computadores de mesa)</p>
       <fieldset>
         <legend>Do que o seu computador precisa?</legend>
@@ -247,7 +273,7 @@ footer a{text-underline-offset:4px}
         </div>
       </fieldset>
       <div class="result" aria-live="polite">
-        <div class="result-head"><h2 id="r-name">Limpeza Preventiva Completa</h2><span class="price" id="r-price">R$ 120</span></div>
+        <div class="result-head"><h2 id="r-name">Limpeza Preventiva Completa</h2><span class="price" id="r-price"><span class="price-old">R$ 120</span>R$ 96</span></div>
         <p id="r-text">Poeira e pasta térmica velha costumam causar calor e ruído. A limpeza cuida dos dois.</p>
         <a class="btn zap" id="r-link" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20agendar%20uma%20Limpeza%20Preventiva." target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp</a>
       </div>
@@ -269,7 +295,7 @@ footer a{text-underline-offset:4px}
 <section class="services" id="servicos">
   <div class="wrap">
     <h2 class="title">Serviços e preços</h2>
-    <p class="sub">Escolha o serviço e a conversa no WhatsApp já abre com a mensagem pronta.</p>
+    <p class="sub">🎄 Promoção especial de Natal com <strong>20% de desconto</strong> em todos os serviços. Escolha o seu e chame direto no WhatsApp.</p>
 
     <div class="cards">
       <article class="card top-pick">
@@ -277,21 +303,21 @@ footer a{text-underline-offset:4px}
         <h3>Limpeza Preventiva Completa</h3>
         <p>Desmontagem minuciosa, higienização de coolers e troca de pasta térmica.</p>
         <ul><li>Desmontagem completa do setup</li><li>Troca de pasta térmica de alto desempenho</li><li>Limpeza detalhada de fans e dissipadores</li><li>Redução significativa de temperaturas</li></ul>
-        <div class="buy"><div class="price">R$ 120<small>por serviço</small></div><a class="btn solid" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20agendar%20uma%20Limpeza%20Preventiva." target="_blank" rel="noopener noreferrer">Solicitar limpeza</a></div>
+        <div class="buy"><div class="price-promo"><span class="price-old">De R$ 120</span><div class="price-now"><div class="price">R$ 96<small>por serviço</small></div><span class="discount-tag">20% OFF</span></div></div><a class="btn solid" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20quero%20aproveitar%20os%2020%25%20OFF%20de%20Natal%20na%20Limpeza%20Preventiva%20%28R%24%2096%29." target="_blank" rel="noopener noreferrer">Solicitar limpeza</a></div>
       </article>
 
       <article class="card">
         <h3>Formatação e Otimização</h3>
         <p>Instalação limpa do sistema com drivers e programas essenciais para máxima performance.</p>
         <ul><li>Instalação limpa do Windows</li><li>Drivers homologados e atualizados</li><li>Programas fundamentais configurados</li></ul>
-        <div class="buy"><div class="price">R$ 80<small>por serviço</small></div><a class="btn outline" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20agendar%20uma%20Formata%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Solicitar formatação</a></div>
+        <div class="buy"><div class="price-promo"><span class="price-old">De R$ 80</span><div class="price-now"><div class="price">R$ 64<small>por serviço</small></div><span class="discount-tag">20% OFF</span></div></div><a class="btn outline" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20quero%20aproveitar%20os%2020%25%20OFF%20de%20Natal%20na%20Formata%C3%A7%C3%A3o%20%28R%24%2064%29." target="_blank" rel="noopener noreferrer">Solicitar formatação</a></div>
       </article>
 
       <article class="card">
         <h3>Montagem de PC Completo</h3>
         <p>Montagem do hardware do zero com acabamento estético e fluxo de ar calibrado.</p>
         <ul><li>Instalação profissional dos componentes</li><li>Cable management limpo e organizado</li><li>Atualização e setup de BIOS</li><li>Testes de estresse e validação térmica</li></ul>
-        <div class="buy"><div class="price">R$ 150<small>por montagem</small></div><a class="btn outline" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20or%C3%A7ar%20uma%20Montagem%20de%20PC." target="_blank" rel="noopener noreferrer">Solicitar montagem</a></div>
+        <div class="buy"><div class="price-promo"><span class="price-old">De R$ 150</span><div class="price-now"><div class="price">R$ 120<small>por montagem</small></div><span class="discount-tag">20% OFF</span></div></div><a class="btn outline" href="https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20quero%20aproveitar%20os%2020%25%20OFF%20de%20Natal%20na%20Montagem%20de%20PC%20%28R%24%20120%29." target="_blank" rel="noopener noreferrer">Solicitar montagem</a></div>
       </article>
     </div>
 
@@ -365,9 +391,9 @@ footer a{text-underline-offset:4px}
 
 <script>
 const options = {
-  calor: ["Limpeza Preventiva Completa","R$ 120","Poeira e pasta térmica velha costumam causar calor e ruído. A limpeza cuida dos dois.","https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20agendar%20uma%20Limpeza%20Preventiva.","Agendar pelo WhatsApp"],
-  lento: ["Formatação e Otimização","R$ 80","Uma instalação limpa do Windows ajuda quando a lentidão vem do sistema. Na dúvida, me chame antes.","https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20agendar%20uma%20Formata%C3%A7%C3%A3o.","Agendar pelo WhatsApp"],
-  montar: ["Montagem de PC Completo","R$ 150","Montagem do zero, cabos organizados, BIOS configurada e testes de estresse. O valor é da montagem.","https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20gostaria%20de%20or%C3%A7ar%20uma%20Montagem%20de%20PC.","Orçar pelo WhatsApp"]
+  calor: ["Limpeza Preventiva Completa",'<span class="price-old">R$ 120</span>R$ 96',"Poeira e pasta térmica velha costumam causar calor e ruído. A limpeza cuida dos dois — com 20% OFF de Natal.","https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20quero%20aproveitar%20os%2020%25%20OFF%20de%20Natal%20na%20Limpeza%20Preventiva%20%28R%24%2096%29.","Agendar com 20% OFF"],
+  lento: ["Formatação e Otimização",'<span class="price-old">R$ 80</span>R$ 64',"Uma instalação limpa do Windows ajuda quando a lentidão vem do sistema. Aproveite os 20% OFF de Natal.","https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20quero%20aproveitar%20os%2020%25%20OFF%20de%20Natal%20na%20Formata%C3%A7%C3%A3o%20%28R%24%2064%29.","Agendar com 20% OFF"],
+  montar: ["Montagem de PC Completo",'<span class="price-old">R$ 150</span>R$ 120',"Montagem do zero, cabos organizados, BIOS configurada e testes de estresse. Com 20% OFF de Natal na montagem.","https://wa.me/5519982072618?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CarliiNTech%20e%20quero%20aproveitar%20os%2020%25%20OFF%20de%20Natal%20na%20Montagem%20de%20PC%20%28R%24%20120%29.","Orçar com 20% OFF"]
 };
 const GLOW={calor:"#ff8a2b",lento:"#38bdf8",montar:"#8b5cf6"};
 document.getElementById("theme").addEventListener("click",()=>{
@@ -383,7 +409,7 @@ document.querySelectorAll('input[name="need"]').forEach(input => input.addEventL
   const [name, price, text, link, label] = options[input.value];
   hero.dataset.mode = input.value;
   document.getElementById("r-name").textContent = name;
-  document.getElementById("r-price").textContent = price;
+  document.getElementById("r-price").innerHTML = price;
   document.getElementById("r-text").textContent = text;
   const a = document.getElementById("r-link");
   a.href = link; a.textContent = label;
@@ -421,6 +447,22 @@ document.getElementById("lbnx").addEventListener("click",()=>go(1));
 document.getElementById("lbx").addEventListener("click",()=>lb.close());
 lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
 lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(-1);if(e.key==="ArrowRight")go(1)});
+})();
+</script>
+<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+(function(){
+const L=document.getElementById("lights"),cols=["#ef4444","#22c55e","#fbbf24","#38bdf8"];
+const n=Math.ceil(innerWidth/46);for(let i=0;i<n;i++){const e=document.createElement("i");e.style.left=(i*46+14)+"px";e.style.setProperty("--c",cols[i%4]);e.style.animationDelay=(i%5)*.4+"s";L.appendChild(e)}
+const cv=document.getElementById("snow");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){cv.remove();return}
+const c=cv.getContext("2d");let W,H,f=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}size();addEventListener("resize",size);
+const N=innerWidth<600?40:80;
+for(let i=0;i<N;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.4+.8,v:Math.random()*.7+.3,d:Math.random()*6});
+let t=0;(function loop(){t+=.01;c.clearRect(0,0,W,H);c.fillStyle="rgba(255,255,255,.85)";
+for(const p of f){p.y+=p.v;p.x+=Math.sin(t+p.d)*.4;if(p.y>H+5){p.y=-5;p.x=Math.random()*W}c.beginPath();c.arc(p.x,p.y,p.r,0,6.3);c.fill()}
+requestAnimationFrame(loop)})();
 })();
 </script>
 </body>
